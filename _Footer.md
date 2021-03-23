@@ -1,1 +1,1 @@
-```Custom footer```
+```For any further queries, please contact pkulkarni@epri.com or dlewis@epri.com```
