@@ -1,4 +1,4 @@
-### Welcome to the TandD-Taxonomy wiki!
+### Welcome to the TransmissionTaxonomy wiki!
 
 Following asset categories are included in the WiKi:
 
