@@ -1,6 +1,11 @@
 ## Asset categories:
 * [Pole-Structure-Components](Pole-Structure-Components)
 * [Latticed-Structure](Latticed-Structure)
-
-
-  Foundation Guys Grounding-System Conductors-Wires Insulators Electrical-Equipment Right-of-Way Other
+* [Foundation](Foundation)
+* [Guys](Guys)
+* [Grounding-System](Grounding-System)
+* [Conductors-Wires](Conductors-Wires)
+* [Insulators](Insulators)
+* [Electrical-Equipment](Electrical-Equipment)
+* [Right-of-Way](Right-of-Way)
+* [Other](Other)
