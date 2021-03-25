@@ -1,0 +1,11 @@
+## Sub-categories
+* [Anchor Bolt Foundation](Anchor-Bolt-Foundation)
+* [Ball and Socket Foundation](Ball-and-Socket-Foundation)
+* [Base Plate Foundation](Base-Plate-Foundation)
+* [Concrete Foundation](Concrete-Foundation)
+* [Direct Embed Foundation](Direct-Embed-Foundation)
+* [Grillage Foundation](Grillage-Foundation)
+* [Other Foundational Component](Other-Foundational-Component)
+* [Plate and Pin Foundation](Plate-and-Pin-Foundation)
+* [Spread Fork Foundation](Spread-Fork-Foundation)
+* [Stub Angle Foundation](Stub-Angle-Foundation)
