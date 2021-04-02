@@ -1,0 +1,13 @@
+Ladder/Attributes/Conditions/Damaged<br>
+Ladder/Attributes/Conditions/Missing<br>
+Ladder/Attributes/Conditions/Other Damage<br>
+Ladder Clip/Attributes/Conditions/Damaged<br>
+Ladder Clip/Attributes/Conditions/Missing<br>
+Ladder Clip/Attributes/Conditions/Other Damage<br>
+Step Bolt/Attributes/Conditions/Bent<br>
+Step Bolt/Attributes/Conditions/Missing<br>
+Step Bolt/Attributes/Conditions/Other Damage<br>
+Step Nut/Attributes/Conditions/Loose<br>
+Step Nut/Attributes/Conditions/Missing<br>
+Step Nut/Attributes/Conditions/Other Damage<br>
+Other Climbing Component/././.<br>

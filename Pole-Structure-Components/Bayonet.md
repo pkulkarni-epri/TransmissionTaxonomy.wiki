@@ -45,3 +45,10 @@ This is how you dropdown
 + Localizing the defect
 
 </details>
+Attributes/Conditions/Bent/.<br>
+Attributes/Conditions/Broken/.<br>
+Attributes/Conditions/Improper Installation/.<br>
+Attributes/Conditions/Leaning/.<br>
+Attributes/Conditions/Lightning Damage/.<br>
+Attributes/Conditions/Missing/.<br>
+Attributes/Conditions/Other Damage/.<br>
