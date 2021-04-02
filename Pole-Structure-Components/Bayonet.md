@@ -1,5 +1,3 @@
-# Bayonet
-
 A Bayonet is a .......
 
 
@@ -18,16 +16,18 @@ A Bayonet is a .......
 </details>
 
 <details>
+<summary>Types</summary>
+<br>
+This is how you dropdown
+</details>
+
+<details>
 <summary>Manufacturer</summary>
 <br>
 This is how you dropdown.
 </details>
 
-<details>
-<summary>Configuration</summary>
-<br>
-This is how you dropdown
-</details>
+
 
 
 <details>
