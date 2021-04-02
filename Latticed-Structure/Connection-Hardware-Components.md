@@ -18,6 +18,7 @@ Clevis/Attributes/Conditions/Missing<br>
 Clevis/Attributes/Conditions/Pin Backing Out<br>
 Clevis/Attributes/Conditions/Slipped Connection<br>
 Clevis/Attributes/Conditions/Worn<br>
+Clevis/Attributes/Conditions/Fretting<br>
 Clevis/Attributes/Conditions/Other Damage<br>
 Cotter Key/Attributes/Conditions/Missing<br>
 Cotter Key/Attributes/Conditions/Pin Backing Out<br>
@@ -71,3 +72,4 @@ Bolt/Attributes/Conditions/Loose<br>
 Bolt/Attributes/Conditions/Missing<br>
 Bolt/Attributes/Conditions/Worn<br>
 Bolt/Attributes/Conditions/Other Damage<br>
+Fretting/././.<br>
